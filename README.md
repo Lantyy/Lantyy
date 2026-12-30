@@ -1,10 +1,6 @@
 ### Hi there 👋, my name is Miles
 
 
-Skills: Communication / SIEMs / Linux / SQL / Python
-
-- 🔭 I’m currently studying for my Net+ certification. 
-- 🌱 I'm currently learning packet capture and analysis using tcpdump and Wireshark.
 - 📫 How to reach me: mileslanterman@gmail.com
 
 
